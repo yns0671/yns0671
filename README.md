@@ -1,29 +1,28 @@
 ## Hi, I'm Yunus 👋
-Electrical and Electronics Engineering Student at METU
+Electrical and Electronics Engineering Student at METU  
 Specializing in Power Engineering
 
-🎯 **Interests**:
-- Power systems & power electronics  
-- Control systems  
+🔬 **Current Role**  
+Research Trainee in Power Systems at TUBITAK MAM
 
-🌱 **Currently Learning**:
+🎯 **Interests**
 - Power systems  
-- Power electronics 
-- Numerical methods and optimization
-- Tia Portal
-- Eplan Electric P8 
+- Power electronics  
 
-🛠️ **Skills**:
-- MATLAB, Simulink
-- Python, NumPy, PyQt6, Pandas, Matplotlib, TensorFlow
-- EPLAN Electric P8
-- Tia Portal
+🌱 **Currently Learning**
+- Power system analysis and modeling  
+- Power electronics and energy conversion  
 
-*Note: Beginner in Simulink and Python libraries, actively learning!*
-  
-📫 **Reach Me**:
-- [yunustosun7106@gmail.com](mailto:yunustosun7106@gmail.com)  
-- [LinkedIn](https://www.linkedin.com/in/yunus-tosun-b71a371b3/)  
+🛠️ **Skills**
+- DIgSILENT PowerFactory  
+- PSS®E  
+- MATLAB, Simulink  
+- Python (NumPy, Pandas, Matplotlib, PyQt6, TensorFlow)  
+- EPLAN Electric P8  
+- TIA Portal  
 
-🤝 I’m excited to collaborate on power engineering, control systems, or AI projects. Let’s connect!
+📫 **Reach Me**
+- 📧 [yunustosun7106@gmail.com](mailto:yunustosun7106@gmail.com)  
+- 💼 [LinkedIn](https://www.linkedin.com/in/yunus-tosun-b71a371b3/)  
 
+🤝 Open to collaboration on **power engineering and power systems projects**.
