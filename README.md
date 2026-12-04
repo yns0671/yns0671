@@ -1,9 +1,9 @@
 ## Hi, I'm Yunus 👋
-Electrical and Electronics Engineering Student at METU  
-Specializing in Power Engineering
+Electrical and Electronics Engineer | MSc Student at METU  
+Specializing in Power Systems
 
 🔬 **Current Role**  
-Research Trainee in Power Systems at TUBITAK MAM
+Researcher in Power Systems at TUBITAK MAM
 
 🎯 **Interests**
 - Power systems  
@@ -17,7 +17,7 @@ Research Trainee in Power Systems at TUBITAK MAM
 - DIgSILENT PowerFactory  
 - PSS®E  
 - MATLAB, Simulink  
-- Python (NumPy, Pandas, Matplotlib, PyQt6, TensorFlow)  
+- Python 
 - EPLAN Electric P8  
 - TIA Portal  
 
